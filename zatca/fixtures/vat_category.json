@@ -1,0 +1,142 @@
+[
+ {
+  "arabic_text": "خدمات التأمين على الحياة المذكورة في المادة 29 من لائحة ضريبة القيمة المضافة",
+  "code": "VATEX-SA-29-7",
+  "docstatus": 0,
+  "doctype": "VAT category",
+  "english_text": "Life insurance services mentioned in Article 29 of the VAT Regulations",
+  "modified": "2024-07-21 16:24:23.871220",
+  "name": "VATEX-SA-29-7",
+  "type": "Exempted"
+ },
+ {
+  "arabic_text": "صادرات الخدمات من المملكة",
+  "code": "VATEX-SA-33",
+  "docstatus": 0,
+  "doctype": "VAT category",
+  "english_text": "Export of services",
+  "modified": "2023-11-06 17:50:57.870087",
+  "name": "VATEX-SA-33",
+  "type": "Zero"
+ },
+ {
+  "arabic_text": "النقل الدولي للبضائع",
+  "code": "VATEX-SA-34-1",
+  "docstatus": 0,
+  "doctype": "VAT category",
+  "english_text": "The international transport of Goods ",
+  "modified": "2025-01-27 16:23:31.422082",
+  "name": "VATEX-SA-34-1",
+  "type": "Zero"
+ },
+ {
+  "arabic_text": "النقل الدولي للركاب",
+  "code": "VATEX-SA-34-2",
+  "docstatus": 0,
+  "doctype": "VAT category",
+  "english_text": "nternational transport of passengers",
+  "modified": "2023-11-06 17:52:49.019066",
+  "name": "VATEX-SA-34-2",
+  "type": "Zero"
+ },
+ {
+  "arabic_text": "الخدمات المرتبطة مباشرة والعرضية لتوريد نقل الركاب الدولي",
+  "code": "VATEX-SA-34-3",
+  "docstatus": 0,
+  "doctype": "VAT category",
+  "english_text": "services directly connected and incidental to a Supply of international passenger transport\n",
+  "modified": "2025-01-27 16:23:07.808855",
+  "name": "VATEX-SA-34-3",
+  "type": "Zero"
+ },
+ {
+  "arabic_text": "توريد وسيلة النقل المؤهلة",
+  "code": "VATEX-SA-34-4",
+  "docstatus": 0,
+  "doctype": "VAT category",
+  "english_text": "Supply of a qualifying means of transport",
+  "modified": "2025-01-27 16:31:14.212666",
+  "name": "VATEX-SA-34-4",
+  "type": "Zero"
+ },
+ {
+  "arabic_text": "الأدوية والمعدات الطبية",
+  "code": "VATEX-SA-35",
+  "docstatus": 0,
+  "doctype": "VAT category",
+  "english_text": "Medicines and medical equipment",
+  "modified": "2025-01-27 16:22:25.058805",
+  "name": "VATEX-SA-35",
+  "type": "Zero"
+ },
+ {
+  "arabic_text": "أي خدمات تتعلق بالبضائع أو نقل الركاب ، على النحو المحدد في المادة الخامسة والعشرين من هذه اللائحة",
+  "code": "VATEX-SA-34-5",
+  "docstatus": 0,
+  "doctype": "VAT category",
+  "english_text": "Any services relating to Goods or passenger transportation, as defined in article twenty five of these Regulations",
+  "modified": "2025-01-27 16:21:21.049283",
+  "name": "VATEX-SA-34-5",
+  "type": "Zero"
+ },
+ {
+  "arabic_text": "المعادن المؤهلة",
+  "code": "VATEX-SA-36",
+  "docstatus": 0,
+  "doctype": "VAT category",
+  "english_text": "Qualifying metals",
+  "modified": "2025-01-27 16:22:06.092771",
+  "name": "VATEX-SA-36",
+  "type": "Zero"
+ },
+ {
+  "arabic_text": "التعليم الخاص للمواطن",
+  "code": "VATEX-SA-EDU",
+  "docstatus": 0,
+  "doctype": "VAT category",
+  "english_text": "Private education to citizen",
+  "modified": "2025-01-27 16:20:05.811877",
+  "name": "VATEX-SA-EDU",
+  "type": "Zero"
+ },
+ {
+  "arabic_text": "الرعاية الصحية الخاصة للمواطنين",
+  "code": "VATEX-SA-HEA",
+  "docstatus": 0,
+  "doctype": "VAT category",
+  "english_text": "Private healthcare to citizen",
+  "modified": "2025-01-27 16:21:47.741539",
+  "name": "VATEX-SA-HEA",
+  "type": "Zero"
+ },
+ {
+  "arabic_text": "الخدمات المالية الواردة في المادة 29 من لائحة ضريبة القيمة المضافة",
+  "code": "VATEX-SA-29",
+  "docstatus": 0,
+  "doctype": "VAT category",
+  "english_text": "Financial services mentioned in Article 29 of the VAT Regulations",
+  "modified": "2024-07-21 16:24:30.304165",
+  "name": "VATEX-SA-29",
+  "type": "Exempted"
+ },
+ {
+  "arabic_text": "صادرات السلع من المملكة",
+  "code": "VATEX-SA-32",
+  "docstatus": 0,
+  "doctype": "VAT category",
+  "english_text": "Export of goods",
+  "modified": "2023-11-06 17:51:28.485774",
+  "name": "VATEX-SA-32",
+  "type": "Zero"
+ },
+ {
+  "arabic_text": "المعاملات العقارية المذكورة في المادة 30 من لائحة ضريبة القيمة المضافة",
+  "code": "VATEX-SA-30",
+  "docstatus": 0,
+  "doctype": "VAT category",
+  "english_text": "Real estate transactions mentioned in Article 30 of the VAT Regulations",
+  "modified": "2024-07-21 16:23:00.737357",
+  "name": "VATEX-SA-30",
+  "type": "Exempted"
+ }
+]
